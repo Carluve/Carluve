@@ -1,45 +1,36 @@
-<div align="center">
+<a href="https://carlosluengo.com"><img src="assets/header.png" width="100%" alt="AI agents, shipped. Carlos Luengo (@carluve): building on Cloudflare, PhD researcher in AI and productivity, lecturer. Workers, Durable Objects, Workers AI."></a>
 
-# Hi, I'm Carlos 👋
+I build AI agents and AI-powered tools on Cloudflare's developer platform, and I study what large language models do to productivity at work. **Sr. Enterprise Account Executive at Cloudflare** (digital natives, startups and ISVs), **PhD candidate in AI & Management** at Universidad de Alcalá, and lecturer at UAH and in the Applied AI master at Visual Business School. Before Cloudflare: Amazon Web Services (generative AI), Microsoft, Insight, Telefónica and Lenovo.
 
-🎓 **PhD candidate in AI & Management · Universidad de Alcalá** | ☁️ **Sr. Enterprise Account Executive · Cloudflare** | 🇪🇸🇨🇳 **UAH × SISU Shanghai**
-
-### 🧰 Frameworks in the Cloudflare family
-
-[![Astro](https://img.shields.io/badge/-Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)](https://astro.build)
-[![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev)
-[![Vitest](https://img.shields.io/badge/-Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)](https://vitest.dev)
-[![Rolldown](https://img.shields.io/badge/-Rolldown-FF5E13?style=flat-square&logo=rolldown&logoColor=white)](https://rolldown.rs)
-[![Oxc](https://img.shields.io/badge/-Oxc-00F7F1?style=flat-square&logo=oxc&logoColor=black)](https://oxc.rs)
-[![Vite+](https://img.shields.io/badge/-Vite%2B-646CFF?style=flat-square&logo=vite&logoColor=white)](https://viteplus.dev)
-[![Deno](https://img.shields.io/badge/-Deno-000000?style=flat-square&logo=deno&logoColor=white)](https://deno.com)
-[![PartyKit](https://img.shields.io/badge/-PartyKit-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://www.partykit.io)
-
-### ⚡ Building on
-
-[![Workers](https://img.shields.io/badge/-Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)](https://workers.cloudflare.com)
-[![Durable Objects](https://img.shields.io/badge/-Durable%20Objects-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://github.com/Carluve/BrowserQuest)
-[![D1 · KV · R2](https://img.shields.io/badge/-D1%20%C2%B7%20KV%20%C2%B7%20R2-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://github.com/Carluve/millonario-cf)
-[![Workers AI · AI Gateway](https://img.shields.io/badge/-Workers%20AI%20%C2%B7%20AI%20Gateway-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://github.com/Carluve/millonario-cf)
-[![Pages](https://img.shields.io/badge/-Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)](https://github.com/Carluve/arkanoidcpp2ts)
-[![Hono](https://img.shields.io/badge/-Hono-E36002?style=flat-square&logo=hono&logoColor=white)](https://hono.dev)
-[![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/Carluve)
-[![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/Carluve/universidad-proyectos)
-[![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://github.com/Carluve/clase)
-[![Amazon Bedrock](https://img.shields.io/badge/-Amazon%20Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white)](https://github.com/Carluve/aws-partyrock-course)
-
-🦞 *Keeping an eye on the agentic-engineering scene — Claude Code, [OpenClaw](https://openclaw.ai) and whatever ships next.*
-
-</div>
-
-## About me
-
-PhD candidate in **Artificial Intelligence and Management** at Universidad de Alcalá, lecturer in postgraduate and executive programmes, and **Sr. Enterprise Account Executive at Cloudflare**, working with digital natives, startups and ISVs. My research studies the **economic and organisational impact of large language models**. Before Cloudflare I worked at Microsoft, Insight, Telefónica, Lenovo and Amazon Web Services.
-
-- 🏫 Universidad de Alcalá — Spain · contributor to the **UAH × SISU Shanghai** programme
-- 🔬 Research: LLM adoption in organisations, AI in education, medical education and LLMs
+- 🤖 Agents and AI products as a daily workflow, not a demo
 - ☁️ Everything I prototype ships on Cloudflare: Workers, Durable Objects, D1, R2, Workers AI
-- 🧪 Vibe coding and agents as a daily workflow, not a demo
+- 🔬 Research: LLM adoption in organisations, AI in education, medical education and LLMs
+
+### Building on
+
+[![Workers](https://img.shields.io/badge/-Workers-F6821F?style=flat-square&logo=cloudflareworkers&logoColor=white)](https://workers.cloudflare.com)
+[![Durable Objects](https://img.shields.io/badge/-Durable%20Objects-F6821F?style=flat-square&logo=cloudflare&logoColor=white)](https://github.com/Carluve/BrowserQuest)
+[![Workers AI · AI Gateway](https://img.shields.io/badge/-Workers%20AI%20%C2%B7%20AI%20Gateway-F6821F?style=flat-square&logo=cloudflare&logoColor=white)](https://github.com/Carluve/millonario-cf)
+[![D1 · KV · R2](https://img.shields.io/badge/-D1%20%C2%B7%20KV%20%C2%B7%20R2-F6821F?style=flat-square&logo=cloudflare&logoColor=white)](https://github.com/Carluve/millonario-cf)
+[![Pages](https://img.shields.io/badge/-Pages-F6821F?style=flat-square&logo=cloudflarepages&logoColor=white)](https://github.com/Carluve/arkanoidcpp2ts)
+[![Hono](https://img.shields.io/badge/-Hono-111113?style=flat-square&logo=hono&logoColor=E36002)](https://hono.dev)
+[![TypeScript](https://img.shields.io/badge/-TypeScript-111113?style=flat-square&logo=typescript&logoColor=3178C6)](https://github.com/Carluve)
+[![Python](https://img.shields.io/badge/-Python-111113?style=flat-square&logo=python&logoColor=FFD43B)](https://github.com/Carluve/universidad-proyectos)
+[![Java](https://img.shields.io/badge/-Java-111113?style=flat-square&logo=openjdk&logoColor=white)](https://github.com/Carluve/clase)
+[![Amazon Bedrock](https://img.shields.io/badge/-Amazon%20Bedrock-111113?style=flat-square&logo=amazonaws&logoColor=white)](https://github.com/Carluve/aws-partyrock-course)
+
+**Frameworks in the Cloudflare family**
+
+[![Astro](https://img.shields.io/badge/-Astro-111113?style=flat-square&logo=astro&logoColor=BC52EE)](https://astro.build)
+[![Vite](https://img.shields.io/badge/-Vite-111113?style=flat-square&logo=vite&logoColor=646CFF)](https://vite.dev)
+[![Vitest](https://img.shields.io/badge/-Vitest-111113?style=flat-square&logo=vitest&logoColor=6E9F18)](https://vitest.dev)
+[![Rolldown](https://img.shields.io/badge/-Rolldown-111113?style=flat-square&logo=rolldown&logoColor=FF5E13)](https://rolldown.rs)
+[![Oxc](https://img.shields.io/badge/-Oxc-111113?style=flat-square&logo=oxc&logoColor=00F7F1)](https://oxc.rs)
+[![Vite+](https://img.shields.io/badge/-Vite%2B-111113?style=flat-square&logo=vite&logoColor=646CFF)](https://viteplus.dev)
+[![Deno](https://img.shields.io/badge/-Deno-111113?style=flat-square&logo=deno&logoColor=white)](https://deno.com)
+[![PartyKit](https://img.shields.io/badge/-PartyKit-111113?style=flat-square&logo=cloudflare&logoColor=F6821F)](https://www.partykit.io)
+
+🦞 *Keeping an eye on the agentic-engineering scene: Claude Code, [OpenClaw](https://openclaw.ai) and whatever ships next.*
 
 ## Projects
 
@@ -47,21 +38,29 @@ PhD candidate in **Artificial Intelligence and Management** at Universidad de Al
 |---|---|---|
 | 🐉 | **[BrowserQuest](https://github.com/Carluve/BrowserQuest)** | Mozilla's HTML5 MMORPG ported natively to Workers + Durable Objects + SQLite (hibernatable WebSockets, Alarms game loop, RPC). **[Live demo](https://browserquest.carluve.workers.dev)** |
 | 💰 | **[millonario-cf](https://github.com/Carluve/millonario-cf)** | *Who Wants to Be a Millionaire?* for financial literacy: Hono on Workers, D1, KV-based RAG, Workers AI via AI Gateway, Turnstile. **[Live demo](https://millonario.carluve.workers.dev)** |
-| 🧹 | **[FocAIRemover](https://github.com/Carluve/FocAIRemover)** | Research prototype: drag-and-drop cleaner for verifiable AI provenance marks (invisible Unicode, DOCX metadata, C2PA). Workers + R2 + D1. **[Live](https://focairemover.carluve.workers.dev)** |
-| ☁️ | **[vibe-coding-spanish](https://github.com/Carluve/vibe-coding-spanish)** | *Cloudflare en Español*: community index of Cloudflare repos, docs and hands-on guides for Spanish speakers |
-| 🌐 | **[carlosluengo-com](https://github.com/Carluve/carlosluengo-com)** | My personal site: Astro on Cloudflare, media on R2. **[carlosluengo.com](https://carlosluengo.com)** |
+| 🧹 | **[FocAIRemover](https://github.com/Carluve/FocAIRemover)** | Research prototype: drag-and-drop cleaner for verifiable AI provenance marks (invisible Unicode, DOCX metadata, C2PA). Workers + R2 + D1. **[Live demo](https://focairemover.carluve.workers.dev)** |
 | 🕹️ | **[arkanoidcpp2ts](https://github.com/Carluve/arkanoidcpp2ts)** | Arkanoid migrated from C++/SFML to TypeScript + HTML5 Canvas in a single vibe-coding session, deployed on Cloudflare Pages |
+| ☁️ | **[vibe-coding-spanish](https://github.com/Carluve/vibe-coding-spanish)** | *Cloudflare en Español*: community index of Cloudflare repos, docs and hands-on guides for Spanish speakers |
+| 🌐 | **[carlosluengo-com](https://github.com/Carluve/carlosluengo-com)** | My personal site and blog: Astro on Cloudflare, media on R2. **[carlosluengo.com](https://carlosluengo.com)** |
 | 📚 | **[aws-partyrock-course](https://github.com/Carluve/aws-partyrock-course)** | Course on building generative AI apps without code on Amazon Bedrock/PartyRock, with a closing hackathon |
 | 🐍 | **[universidad-proyectos](https://github.com/Carluve/universidad-proyectos)** · **[clase](https://github.com/Carluve/clase)** | Teaching material: Python fundamentals step by step, and Java class exercises |
 
-## GitHub Activity
+## Latest from the blog
 
-![Carluve's contribution graph](https://ghchart.rshah.org/F38020/Carluve)
+*Posts in Spanish, at [carlosluengo.com](https://carlosluengo.com/blog)*
+
+- **[Criptografía e IA: qué ha pasado esta semana, paso a paso](https://carlosluengo.com/blog/criptografia-e-ia-semana-poscuantica)**: AI models, cryptography and why the post-quantum migration just moved up (Dec 2026)
+- **[Black Friday 2026: el primer fin de semana de los agentes que compran](https://carlosluengo.com/blog/black-friday-2026-agentes-ia)**: what Cloudflare Radar shows about AI shopping agents on checkout pages (Nov 2026)
+- **[Tus primeros 90 días: el memo de entrada](https://carlosluengo.com/blog/producto-primeros-90-dias)**: the Product series, part 10: starting as a product manager in a new team (Nov 2026)
+
+## GitHub activity
+
+![Carluve's contribution graph](https://ghchart.rshah.org/F6821F/Carluve)
 
 ## Connect
 
-[![Website](https://img.shields.io/badge/-carlosluengo.com-F38020?style=flat-square&logo=astro&logoColor=white)](https://carlosluengo.com)
-[![LinkedIn](https://img.shields.io/badge/-carlosluengo-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlosluengo/)
-[![X](https://img.shields.io/badge/-@carluve-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/carluve)
-[![Google Scholar](https://img.shields.io/badge/-Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.es/citations?user=ikUrqYkAAAAJ)
-[![ORCID](https://img.shields.io/badge/-0009--0008--2591--1210-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-2591-1210)
+[![Website](https://img.shields.io/badge/-carlosluengo.com-F6821F?style=flat-square&logo=astro&logoColor=white)](https://carlosluengo.com)
+[![LinkedIn](https://img.shields.io/badge/-carlosluengo-111113?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlosluengo/)
+[![X](https://img.shields.io/badge/-@carluve-111113?style=flat-square&logo=x&logoColor=white)](https://x.com/carluve)
+[![Google Scholar](https://img.shields.io/badge/-Google%20Scholar-111113?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.es/citations?user=ikUrqYkAAAAJ)
+[![ORCID](https://img.shields.io/badge/-0009--0008--2591--1210-111113?style=flat-square&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0008-2591-1210)
