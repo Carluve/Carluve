@@ -1,6 +1,6 @@
 <a href="https://carlosluengo.com"><img src="assets/header.png" width="100%" alt="AI agents, shipped. Carlos Luengo (@carluve): building on Cloudflare, PhD researcher in AI and productivity, lecturer. Workers, Durable Objects, Workers AI."></a>
 
-I build AI agents and AI-powered tools on Cloudflare's developer platform, and I study what large language models do to productivity at work. **Sr. Enterprise Account Executive at Cloudflare** (digital natives, startups and ISVs), **PhD candidate in AI & Management** at Universidad de Alcalá, and lecturer at UAH and in the Applied AI master at Visual Business School. Before Cloudflare: Amazon Web Services (generative AI), Microsoft, Insight, Telefónica and Lenovo.
+I build AI agents and AI-powered tools on Cloudflare's developer platform, and I study what large language models do to productivity at work. **Sr. Enterprise Account Executive at Cloudflare** (digital natives, startups and ISVs), **PhD researcher in AI & productivity** at Universidad de Alcalá, and lecturer at UAH and in the Applied AI master at Visual Business School. Before Cloudflare: Amazon Web Services (generative AI), Microsoft, Insight, Telefónica and Lenovo.
 
 - 🤖 Agents and AI products as a daily workflow, not a demo
 - ☁️ Everything I prototype ships on Cloudflare: Workers, Durable Objects, D1, R2, Workers AI
